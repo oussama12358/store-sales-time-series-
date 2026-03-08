@@ -2,7 +2,7 @@
 
 A semi-industrial machine learning pipeline for time series forecasting using store sales data. This project implements a comprehensive 6-phase approach from baseline model to production-ready predictions.
 
-## 📋 Project Overview
+##  Project Overview
 
 This notebook implements a complete forecasting pipeline:
 - **Phase 1**: Clean baseline with basic features
@@ -12,7 +12,7 @@ This notebook implements a complete forecasting pipeline:
 - **Phase 5**: Error analysis and feature importance
 - **Phase 6**: Final submission and results
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Python 3.7+
@@ -34,7 +34,7 @@ pip install -r requirements.txt
 3. Run the notebook:
 - Open `store-sales-time-series (1).ipynb` in Jupyter Notebook or VS Code
 
-## 📦 Dependencies
+##  Dependencies
 
 - **pandas**: Data manipulation and analysis
 - **numpy**: Numerical computing
@@ -43,7 +43,7 @@ pip install -r requirements.txt
 - **xgboost**: Gradient boosting models
 - **optuna**: Hyperparameter optimization
 
-## 📊 Key Features
+##  Key Features
 
 ### Feature Engineering
 - **Temporal Features**: Day of week, month, year, day of year, weekend flag
@@ -58,21 +58,21 @@ pip install -r requirements.txt
 - **Validation**: Time Series Split (5 folds)
 - **Optimization**: Optuna (20 trials)
 
-## 📈 Results
+##  Results
 
 The pipeline progressively improves performance:
 - **Baseline RMSLE**: Established with basic features only
 - **Phase 2 RMSLE**: Improved with advanced features
 - **Final RMSLE**: Optimized with best hyperparameters
 
-## 📁 Output Files
+##  Output Files
 
 - `submission_baseline.csv`: First submission with baseline model
 - `submission_final.csv`: Final optimized submission
 - `error_analysis.png`: Error distribution analysis
 - `feature_importance.png`: Feature importance chart
 
-## 🔧 Configuration
+##  Configuration
 
 Key parameters can be modified in the notebook:
 - Lag periods: `[1, 7, 14, 30]`
@@ -80,17 +80,17 @@ Key parameters can be modified in the notebook:
 - Model hyperparameters: Tuned via Optuna
 - Validation split: Last 30 days
 
-## 💡 Notes
+##  Notes
 
 - Time-based splits are used (NO random split) to prevent data leakage
 - Log transformation applied to sales target for better RMSLE
 - Lag features properly shifted to prevent leakage
 - All encoding fitted on training data only
 
-## 📝 License
+##  License
 
 Open source - Feel free to use and modify
 
-## 👤 Author
+##  Author
 
 Created as a comprehensive time series forecasting pipeline
